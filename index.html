@@ -214,16 +214,15 @@
         // --------------------------------------------------------
         // KONFIGURASI FIREBASE CLOUD (Ganti dengan data asli Anda)
         // --------------------------------------------------------
-    const firebaseConfig = {
-        apiKey: "AIzaSyAQX5xSmNVC62EWEX2Kc8o3XB43_ce6uqw",
-        authDomain: "pro-realtime-billing.firebaseapp.com",
-        databaseURL: "https://pro-realtime-billing-default-rtdb.asia-southeast1.firebasedatabase.app",
-        projectId: "pro-realtime-billing",
-        storageBucket: "pro-realtime-billing.firebasestorage.app",
-       messagingSenderId: "797884353356",
-       appId: "1:797884353356:web:ae97eaf3593cd2bd621de9"
-       };
-
+const firebaseConfig = {
+  apiKey: "AIzaSyAQX5xSmNVC62EWEX2Kc8o3XB43_ce6uqw",
+  authDomain: "pro-realtime-billing.firebaseapp.com",
+  databaseURL: "https://pro-realtime-billing-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "pro-realtime-billing",
+  storageBucket: "pro-realtime-billing.firebasestorage.app",
+  messagingSenderId: "797884353356",
+  appId: "1:797884353356:web:ae97eaf3593cd2bd621de9"
+};
         // Inisialisasi Aplikasi
         const app = initializeApp(firebaseConfig);
         const db = getDatabase(app);
